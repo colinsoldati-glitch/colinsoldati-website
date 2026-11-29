@@ -179,6 +179,16 @@
       "venue": "Sion-Pôle Musique, Black Box",
       "url": "https://redevents.world/fr/event/990-abba-hits-by-mystery-ensemble.html?date=2026-12-19%2019:00:00",
       "published": true
+    },
+    {
+      "date": "2027-01-01",
+      "time": "17:00",
+      "title": {
+        "fr": "Concert du Nouvel An 2027 - Les Ondes"
+      },
+      "city": "Chêne-Bougerie",
+      "venue": "Salle communale J. -J. Gautier : Rte du Vallon 1, 1224 Chêne-Bougeries",
+      "published": true
     }
   ]
 }
