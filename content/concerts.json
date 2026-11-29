@@ -3,46 +3,31 @@
     {
       "date": "2026-07-07",
       "time": "19:00",
-      "city": "Lundsberg",
-      "venue": "Église / Church",
-      "url": "",
-      "published": true,
       "title": {
         "fr": "Récital avec Max Merazzi-Jacobson",
         "en": "Recital with Max Merazzi-Jacobson",
         "de": "Rezital mit Max Merazzi-Jacobson"
       },
+      "city": "Lundsberg",
+      "venue": "Église / Church",
       "details": {
-        "fr": "",
-        "en": "",
-        "de": ""
-      }
+        "fr": "Sonate de Franck, Sonate No. 3 de Grieg"
+      },
+      "published": true
     },
     {
       "date": "2026-09-17",
       "time": "18:30",
-      "city": "",
-      "venue": "",
-      "url": "",
-      "published": true,
       "title": {
         "fr": "Les Vendanges Musicales – musique de chambre",
         "en": "Les Vendanges Musicales – chamber music",
         "de": "Les Vendanges Musicales – Kammermusik"
       },
-      "details": {
-        "fr": "",
-        "en": "",
-        "de": ""
-      }
+      "published": true
     },
     {
       "date": "2026-09-24",
       "time": "20:00",
-      "city": "",
-      "venue": "",
-      "url": "https://o-s-v.ch",
-      "published": true,
       "title": {
         "fr": "Orchestre Symphonique en Vogue",
         "en": "Orchestre Symphonique en Vogue",
@@ -52,15 +37,13 @@
         "fr": "Anton Bruckner · Symphonie n° 8",
         "en": "Anton Bruckner · Symphony No. 8",
         "de": "Anton Bruckner · Sinfonie Nr. 8"
-      }
+      },
+      "url": "https://o-s-v.ch",
+      "published": true
     },
     {
       "date": "2026-09-25",
       "time": "20:00",
-      "city": "",
-      "venue": "",
-      "url": "https://o-s-v.ch",
-      "published": true,
       "title": {
         "fr": "Orchestre Symphonique en Vogue",
         "en": "Orchestre Symphonique en Vogue",
@@ -70,151 +53,107 @@
         "fr": "Anton Bruckner · Symphonie n° 8",
         "en": "Anton Bruckner · Symphony No. 8",
         "de": "Anton Bruckner · Sinfonie Nr. 8"
-      }
+      },
+      "url": "https://o-s-v.ch",
+      "published": true
     },
     {
       "date": "2026-09-26",
-      "time": "",
-      "city": "",
-      "venue": "",
-      "url": "https://www.orchestrebisrepetita.com",
-      "published": true,
       "title": {
         "fr": "Orchestre Bis Repetita",
         "en": "Orchestre Bis Repetita",
         "de": "Orchestre Bis Repetita"
       },
-      "details": {
-        "fr": "",
-        "en": "",
-        "de": ""
-      }
+      "url": "https://www.orchestrebisrepetita.com",
+      "published": true
     },
     {
       "date": "2026-09-27",
-      "time": "",
-      "city": "",
-      "venue": "",
-      "url": "https://www.orchestrebisrepetita.com",
-      "published": true,
       "title": {
         "fr": "Orchestre Bis Repetita",
         "en": "Orchestre Bis Repetita",
         "de": "Orchestre Bis Repetita"
       },
-      "details": {
-        "fr": "",
-        "en": "",
-        "de": ""
-      }
+      "url": "https://www.orchestrebisrepetita.com",
+      "published": true
     },
     {
       "date": "2026-11-18",
       "time": "14:00",
-      "city": "Zürich",
-      "venue": "Fraumünster",
-      "url": "",
-      "published": true,
       "title": {
         "fr": "Concert Hatt Bücher",
         "en": "Hatt Bücher concert",
         "de": "Hatt Bücher Konzert"
       },
-      "details": {
-        "fr": "",
-        "en": "",
-        "de": ""
-      }
+      "city": "Zürich",
+      "venue": "Fraumünster",
+      "published": true
     },
     {
       "date": "2026-11-18",
       "time": "17:00",
-      "city": "Zürich",
-      "venue": "Fraumünster",
-      "url": "",
-      "published": true,
       "title": {
         "fr": "Concert Hatt Bücher",
         "en": "Hatt Bücher concert",
         "de": "Hatt Bücher Konzert"
       },
-      "details": {
-        "fr": "",
-        "en": "",
-        "de": ""
-      }
+      "city": "Zürich",
+      "venue": "Fraumünster",
+      "published": true
     },
     {
       "date": "2026-11-27",
-      "time": "",
-      "city": "",
-      "venue": "",
-      "url": "https://choeur-faller.ch",
-      "published": true,
       "title": {
         "fr": "Chœur Faller",
         "en": "Chœur Faller",
         "de": "Chœur Faller"
       },
-      "details": {
-        "fr": "",
-        "en": "",
-        "de": ""
-      }
+      "url": "https://choeur-faller.ch",
+      "published": true
     },
     {
       "date": "2026-11-29",
-      "time": "",
-      "city": "",
-      "venue": "",
-      "url": "https://choeur-faller.ch",
-      "published": true,
       "title": {
         "fr": "Chœur Faller",
         "en": "Chœur Faller",
         "de": "Chœur Faller"
       },
-      "details": {
-        "fr": "",
-        "en": "",
-        "de": ""
-      }
+      "url": "https://choeur-faller.ch",
+      "published": true
     },
     {
       "date": "2027-06-25",
-      "time": "",
-      "city": "Porrentruy",
-      "venue": "Salle de l’Inter",
-      "url": "https://festiju.ch",
-      "published": true,
       "title": {
         "fr": "Concert Jeunes Talents",
         "en": "Young Talents Concert",
         "de": "Konzert Junge Talente"
       },
+      "city": "Porrentruy",
+      "venue": "Salle de l’Inter",
       "details": {
         "fr": "Festival du Jura",
         "en": "Festival du Jura",
         "de": "Festival du Jura"
-      }
+      },
+      "url": "https://festiju.ch",
+      "published": true
     },
     {
       "date": "2027-09-24",
-      "time": "",
-      "city": "Saint-Imier",
-      "venue": "Collégiale",
-      "url": "https://festiju.ch",
-      "published": true,
       "title": {
         "fr": "Concert Jeunes Talents",
         "en": "Young Talents Concert",
         "de": "Konzert Junge Talente"
       },
+      "city": "Saint-Imier",
+      "venue": "Collégiale",
       "details": {
         "fr": "Festival du Jura",
         "en": "Festival du Jura",
         "de": "Festival du Jura"
-      }
+      },
+      "url": "https://festiju.ch",
+      "published": true
     }
   ]
 }
