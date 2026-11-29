@@ -1,0 +1,1 @@
+document.querySelectorAll('.menu-toggle').forEach(b=>b.addEventListener('click',()=>{const n=document.getElementById(b.getAttribute('aria-controls'));b.setAttribute('aria-expanded',String(n.classList.toggle('open')));}));
