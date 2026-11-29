@@ -1,0 +1,221 @@
+media:
+  input: assets
+  output: /assets
+  categories:
+  - image
+  rename: safe
+content:
+- name: concerts
+  label: Concerts
+  type: file
+  path: content/concerts.json
+  format: json
+  fields:
+  - name: concerts
+    label: Dates de concerts
+    type: object
+    list: true
+    fields:
+    - name: date
+      label: Date
+      type: date
+      required: true
+    - name: time
+      label: Heure (HH:MM)
+      type: string
+    - name: title
+      label: Titre
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+        required: true
+      - name: en
+        label: English
+        type: string
+      - name: de
+        label: Deutsch
+        type: string
+    - name: city
+      label: Ville
+      type: string
+    - name: venue
+      label: Salle
+      type: string
+    - name: details
+      label: Programme
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: text
+      - name: en
+        label: English
+        type: text
+      - name: de
+        label: Deutsch
+        type: text
+    - name: url
+      label: Lien HTTPS
+      type: string
+    - name: published
+      label: Publié
+      type: boolean
+- name: fr
+  label: Textes – Français
+  type: file
+  path: content/fr.json
+  format: json
+  fields:
+  - name: tag
+    label: Sous-titre
+    type: string
+  - name: intro
+    label: Introduction
+    type: text
+  - name: bio
+    label: Biographie
+    type: text
+  - name: contact
+    label: Contact
+    type: text
+  - name: media
+    label: Légende des médias
+    type: text
+- name: en
+  label: Textes – English
+  type: file
+  path: content/en.json
+  format: json
+  fields:
+  - name: tag
+    label: Sous-titre
+    type: string
+  - name: intro
+    label: Introduction
+    type: text
+  - name: bio
+    label: Biographie
+    type: text
+  - name: contact
+    label: Contact
+    type: text
+  - name: media
+    label: Légende des médias
+    type: text
+- name: de
+  label: Textes – Deutsch
+  type: file
+  path: content/de.json
+  format: json
+  fields:
+  - name: tag
+    label: Sous-titre
+    type: string
+  - name: intro
+    label: Introduction
+    type: text
+  - name: bio
+    label: Biographie
+    type: text
+  - name: contact
+    label: Contact
+    type: text
+  - name: media
+    label: Légende des médias
+    type: text
+- name: media
+  label: Médias – galerie publique
+  type: file
+  path: content/media.json
+  format: json
+  fields:
+  - name: items
+    label: Médias
+    type: object
+    list: true
+    fields:
+    - name: type
+      label: Type
+      type: select
+      options:
+        values:
+        - label: Photo
+          value: photo
+        - label: Vidéo
+          value: video
+      required: true
+    - name: image
+      label: Photo
+      type: image
+      options:
+        extensions:
+        - jpg
+        - jpeg
+        - png
+        - webp
+        - avif
+        rename: safe
+    - name: url
+      label: Lien vidéo HTTPS
+      type: string
+    - name: caption
+      label: Légende
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English
+        type: string
+      - name: de
+        label: Deutsch
+        type: string
+    - name: alt
+      label: Description alternative (SEO et accessibilité)
+      type: object
+      fields:
+      - name: fr
+        label: Français
+        type: string
+      - name: en
+        label: English
+        type: string
+      - name: de
+        label: Deutsch
+        type: string
+    - name: credit
+      label: Crédit
+      type: string
+    - name: published
+      label: Publié
+      type: boolean
+- name: settings
+  label: Paramètres
+  type: file
+  path: content/settings.json
+  format: json
+  fields:
+  - name: portrait
+    label: Portrait
+    type: image
+  - name: credit
+    label: Crédit photo
+    type: string
+  - name: cadenza
+    label: Cadenza
+    type: string
+  - name: instagram
+    label: Instagram
+    type: string
+  - name: youtube
+    label: YouTube
+    type: string
+  - name: contact_endpoint
+    label: URL Formspree
+    type: string
+  - name: analytics_token
+    label: Jeton public Cloudflare Web Analytics
+    type: string
