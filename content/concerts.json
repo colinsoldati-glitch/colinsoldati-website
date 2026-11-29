@@ -168,6 +168,17 @@
       },
       "url": "https://www.sinfonia-vs.ch/fr/concerts/beethoven-missa-in-c-s4gfn",
       "published": true
+    },
+    {
+      "date": "2026-12-19",
+      "time": "19:00",
+      "title": {
+        "fr": "Mystery Ensemble - ABBA hits"
+      },
+      "city": "Sion",
+      "venue": "Sion-Pôle Musique, Black Box",
+      "url": "https://redevents.world/fr/event/990-abba-hits-by-mystery-ensemble.html?date=2026-12-19%2019:00:00",
+      "published": true
     }
   ]
 }
