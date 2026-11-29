@@ -328,6 +328,28 @@
       },
       "url": "https://sjso.ch/fruehjahrstournee/",
       "published": true
+    },
+    {
+      "date": "2027-06-05",
+      "time": "à venir",
+      "title": {
+        "fr": "Concert Vivaldi (solo)"
+      },
+      "details": {
+        "fr": "Concerto pour 4 violons de Vivaldi"
+      },
+      "published": true
+    },
+    {
+      "date": "2027-05-06",
+      "time": "à venir",
+      "title": {
+        "fr": "Concert Vivaldi (solo)"
+      },
+      "details": {
+        "fr": "Concerto pour 4 violons de Vivaldi"
+      },
+      "published": true
     }
   ]
 }
