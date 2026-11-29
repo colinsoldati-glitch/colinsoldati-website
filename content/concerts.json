@@ -154,6 +154,20 @@
       },
       "url": "https://festiju.ch",
       "published": true
+    },
+    {
+      "date": "2026-12-18",
+      "time": "20:00",
+      "title": {
+        "fr": "Concert Sinfonia-VS"
+      },
+      "city": "Sion",
+      "venue": "Noda BCVS",
+      "details": {
+        "fr": "Découvrez la musique de Patrice Muzard, interprétée par le Sinfonia Valais, sous la direction du chef d'orchestre Anthony Fournier"
+      },
+      "url": "https://www.sinfonia-vs.ch/fr/concerts/beethoven-missa-in-c-s4gfn",
+      "published": true
     }
   ]
 }
