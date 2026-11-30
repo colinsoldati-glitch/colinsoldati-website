@@ -4,7 +4,9 @@
       "type": "photo",
       "image": "/assets/colin-soldati-portrait.webp",
       "caption": {
-        "fr": "Colin Soldati - Portrait"
+        "fr": "Colin Soldati - Portrait",
+        "en": "Colin Soldati – Portrait",
+        "de": "Colin Soldati – Porträt"
       },
       "alt": {
         "fr": "Photo en noir et blanc du violoniste Colin Soldati avec son violon",
