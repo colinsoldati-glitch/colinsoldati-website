@@ -66,7 +66,7 @@ def render(l,p):
   privacy={'fr':'Vos informations servent uniquement à répondre à votre message.','en':'Your information is used only to reply to your message.','de':'Ihre Angaben werden nur zur Beantwortung Ihrer Nachricht verwendet.'}[l]
   body=heading(t['contact'])+f'<section class="contact-layout"><div><p class="lead">{h(c["contact"])}</p>{social()}</div><form class="contact-form" method="post"'+(f' action="{h(endpoint)}"' if endpoint else '')+f'>{notice}<label>{h(t["name"])}<input name="name" autocomplete="name" required maxlength="200"{disabled}></label><label>{h(t["email"])}<input type="email" name="email" autocomplete="email" required maxlength="254"{disabled}></label><label>{h(t["subject"])}<input name="subject" maxlength="200"{disabled}></label><label>{h(t["message"])}<textarea name="message" required rows="6" maxlength="6000"{disabled}></textarea></label><div class="trap" aria-hidden="true"><label>Website<input name="_gotcha" tabindex="-1" autocomplete="off"></label></div><button class="button" type="submit"{disabled}>{h(t["send"])} ↗</button><p class="fineprint">{h(privacy)}</p></form></section>'
  if p!='contact':body+=f'<section class="contact-strip"><p>{h(t["contact"])}</p><a class="text-link" href="{h(link("contact"))}">{h(t["contact_cta"])} ↗</a></section>'
-  from privacy import privacy_section, privacy_link
+ from privacy import privacy_section, privacy_link
  if p=='contact': body+=privacy_section(l)
  footer=f'<footer><div class="wrap footer-inner">{brand()}<p>© {today[:4]} Colin Soldati. {h(t["rights"])}</p><div>{social()}{privacy_link(l,link("contact"))}</div></div></footer>'
  title=f'Colin Soldati — {c["tag"]}' if p=='home' else f'{t[p]} — Colin Soldati | {c["tag"]}'
