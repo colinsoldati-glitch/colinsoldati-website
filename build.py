@@ -77,6 +77,34 @@ def render(l,p):
  if p=='media':
   schema['primaryImageOfPage']={'@type':'ImageObject','contentUrl':og}
   schema['image']=[{'@type':'ImageObject','contentUrl':BASE+safe(m['image']) if safe(m['image']).startswith('/') else safe(m['image']),'caption':loc(m.get('caption',{}),l),**({'creditText':m['credit']} if m.get('credit') else {})} for m in gallery_items() if m.get('type')=='photo']
+   person.pop('@context', None)
+
+ website = {
+  '@type': 'WebSite',
+  '@id': BASE + '/#website',
+  'url': BASE + '/',
+  'name': 'Colin Soldati',
+  'inLanguage': list(LANGS),
+  'publisher': {'@id': BASE + '/#person'}
+ }
+
+ if p in ('home', 'bio'):
+  schema = {
+   '@type': 'ProfilePage' if p == 'bio' else 'WebPage',
+   'name': title,
+   'url': canonical,
+   'mainEntity': {'@id': BASE + '/#person'}
+  }
+
+ schema.pop('@context', None)
+ schema['@id'] = canonical + '#webpage'
+ schema['inLanguage'] = l
+ schema['isPartOf'] = {'@id': BASE + '/#website'}
+
+ schema = {
+  '@context': 'https://schema.org',
+  '@graph': [website, person, schema]
+ }
  ld=json.dumps(schema,ensure_ascii=False).replace('<','\\u003c'); token=settings.get('analytics_token',''); analytics=f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon="{h(json.dumps({"token":token}))}"></script>' if token else ''
  return f'<!doctype html><html lang="{l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{h(title)}</title><meta name="description" content="{h(desc)}"><link rel="canonical" href="{canonical}">{alt}<meta property="og:type" content="website"><meta property="og:title" content="{h(title)}"><meta property="og:description" content="{h(desc)}"><meta property="og:url" content="{canonical}"><meta property="og:image" content="{h(og)}"><meta property="og:image:alt" content="{h(t["photo"])}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="{rel("/assets/favicon.png")}"><link rel="stylesheet" href="{rel("/assets/style.css")}"><script type="application/ld+json">{ld}</script><script defer src="{rel("/assets/site.js")}"></script>{analytics}</head><body>{header}<main id="main" class="wrap">{body}</main>{footer}</body></html>'
 if OUT.exists():shutil.rmtree(OUT)
