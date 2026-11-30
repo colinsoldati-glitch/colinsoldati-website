@@ -12,7 +12,7 @@ def safe(x):
  x=str(x or ''); return quote(unquote(x),safe='/') if x.startswith('/assets/') and '..' not in unquote(x) and (ROOT/unquote(x).lstrip('/')).is_file() else (x if urlsplit(x).scheme=='https' and urlsplit(x).netloc else '')
 def loc(d,l):
  d=d or {}; return d.get(l) or d.get('fr','')
-labels=read('labels.json'); texts={l:read(f'content/{l}.json') for l in LANGS}; settings=read('content/settings.json'); events=read('content/concerts.json')['concerts']; media=read('content/media.json')['items']; today=datetime.now(ZoneInfo('Europe/Zurich')).date().isoformat();
+labels=read('labels.json'); texts={l:read(f'content/{l}.json') for l in LANGS}; settings=read('content/settings.json'); events=[read(f.relative_to(ROOT)) for f in sorted((ROOT/'content/concerts').glob('*.json'))]; media=read('content/media.json')['items']; today=datetime.now(ZoneInfo('Europe/Zurich')).date().isoformat();
 # Override only for deterministic local preview, never in the workflow.
 today=os.environ.get('SITE_DATE',today)
 valid=sorted([e for e in events if e.get('published') and e.get('date')],key=lambda e:(e['date'],e.get('time') or '')); upcoming=[e for e in valid if e['date']>=today]; past=[e for e in valid if e['date']<today][::-1]

@@ -1,0 +1,17 @@
+{
+  "date": "2027-06-25",
+  "title": {
+    "fr": "Concert Jeunes Talents",
+    "en": "Young Talents Concert",
+    "de": "Konzert Junge Talente"
+  },
+  "city": "Porrentruy",
+  "venue": "Salle de l’Inter",
+  "details": {
+    "fr": "Festival du Jura",
+    "en": "Festival du Jura",
+    "de": "Festival du Jura"
+  },
+  "url": "https://festiju.ch",
+  "published": true
+}

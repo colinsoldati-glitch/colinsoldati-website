@@ -1,0 +1,17 @@
+{
+  "date": "2027-09-24",
+  "title": {
+    "fr": "Concert Jeunes Talents",
+    "en": "Young Talents Concert",
+    "de": "Konzert Junge Talente"
+  },
+  "city": "Saint-Imier",
+  "venue": "Collégiale",
+  "details": {
+    "fr": "Festival du Jura",
+    "en": "Festival du Jura",
+    "de": "Festival du Jura"
+  },
+  "url": "https://festiju.ch",
+  "published": true
+}
