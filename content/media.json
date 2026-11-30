@@ -13,6 +13,22 @@
       },
       "credit": "Colin Soldati",
       "published": true
+    },
+    {
+      "type": "photo",
+      "image": "/assets/colin-soldati-photo-portrait.webp",
+      "caption": {
+        "fr": "Colin Soldati - Portrait",
+        "en": "Colin Soldati - Portrait",
+        "de": "Colin Soldati - Porträt"
+      },
+      "alt": {
+        "fr": "Portrait en noir et blanc de Colin Soldati tenant son violon.",
+        "en": "Black-and-white portrait of Colin Soldati holding his violin.",
+        "de": "Schwarzweissporträt von Colin Soldati mit seiner Violine."
+      },
+      "credit": "Colin Soldati",
+      "published": true
     }
   ]
 }
