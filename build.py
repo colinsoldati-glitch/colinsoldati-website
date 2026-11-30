@@ -77,7 +77,7 @@ def render(l,p):
  if p=='media':
   schema['primaryImageOfPage']={'@type':'ImageObject','contentUrl':og}
   schema['image']=[{'@type':'ImageObject','contentUrl':BASE+safe(m['image']) if safe(m['image']).startswith('/') else safe(m['image']),'caption':loc(m.get('caption',{}),l),**({'creditText':m['credit']} if m.get('credit') else {})} for m in gallery_items() if m.get('type')=='photo']
-   person.pop('@context', None)
+ person.pop('@context', None)
 
  website = {
   '@type': 'WebSite',
