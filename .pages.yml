@@ -7,61 +7,65 @@ media:
 content:
 - name: concerts
   label: Concerts
-  type: file
-  path: content/concerts.json
+  type: collection
+  path: content/concerts
   format: json
+  filename: "{fields.date}-{hour}{minute}{second}.json"
+  view:
+    fields: [title.fr, date, city, published]
+    primary: title.fr
+    sort: [date, title.fr, city]
+    search: [title.fr, title.en, title.de, city, venue]
+    default:
+      sort: date
+      order: desc
   fields:
-  - name: concerts
-    label: Dates de concerts
+  - name: date
+    label: Date
+    type: date
+    required: true
+  - name: time
+    label: Heure (HH:MM)
+    type: string
+  - name: title
+    label: Titre
     type: object
-    list: true
     fields:
-    - name: date
-      label: Date
-      type: date
+    - name: fr
+      label: Français
+      type: string
       required: true
-    - name: time
-      label: Heure (HH:MM)
+    - name: en
+      label: English
       type: string
-    - name: title
-      label: Titre
-      type: object
-      fields:
-      - name: fr
-        label: Français
-        type: string
-        required: true
-      - name: en
-        label: English
-        type: string
-      - name: de
-        label: Deutsch
-        type: string
-    - name: city
-      label: Ville
+    - name: de
+      label: Deutsch
       type: string
-    - name: venue
-      label: Salle
-      type: string
-    - name: details
-      label: Programme
-      type: object
-      fields:
-      - name: fr
-        label: Français
-        type: text
-      - name: en
-        label: English
-        type: text
-      - name: de
-        label: Deutsch
-        type: text
-    - name: url
-      label: Lien HTTPS
-      type: string
-    - name: published
-      label: Publié
-      type: boolean
+  - name: city
+    label: Ville
+    type: string
+  - name: venue
+    label: Salle
+    type: string
+  - name: details
+    label: Programme
+    type: object
+    fields:
+    - name: fr
+      label: Français
+      type: text
+    - name: en
+      label: English
+      type: text
+    - name: de
+      label: Deutsch
+      type: text
+  - name: url
+    label: Lien HTTPS
+    type: string
+  - name: published
+    label: Publié
+    type: boolean
 - name: fr
   label: Textes – Français
   type: file
